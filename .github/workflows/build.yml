@@ -1,0 +1,49 @@
+name: Public CV
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  workflow_dispatch:
+
+jobs:
+  pii-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  build:
+    needs: pii-check
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install "rendercv[full]"
+      - run: rendercv render cv.yaml
+
+      - name: Verify no PII in rendered PDF
+        run: |
+          sudo apt-get install -y poppler-utils
+          PDF=$(ls rendercv_output/*.pdf)
+          pdftotext "$PDF" out.txt
+          if grep -Eq '\+?[0-9][0-9 ()/-]{8,}[0-9]' out.txt; then echo "Phone-like number found"; exit 1; fi
+          if grep -Eq '[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[a-z]{2,}' out.txt; then echo "Email found"; exit 1; fi
+          PAGES=$(pdfinfo "$PDF" | awk '/^Pages/{print $2}')
+          [ "$PAGES" -le 2 ] || { echo "CV is $PAGES pages"; exit 1; }
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cv-public
+          path: rendercv_output/*.pdf
+
+      - name: Release on tag
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: rendercv_output/*.pdf
