@@ -1,0 +1,65 @@
+cv:
+  name: Luka Perkovic
+  location: Málaga, Spain · EU Citizen
+  social_networks:
+    - network: LinkedIn
+      username: your-linkedin-handle
+    - network: GitHub
+      username: your-github-handle
+  sections:
+    experience:
+      - company: EPAM Systems
+        position: Senior Machine Learning Engineer
+        location: Málaga, Spain
+        start_date: 2021-07
+        end_date: present
+        summary: "Promoted twice: Data Scientist (Jul 2021) → ML Engineer (Dec 2023) → Senior ML Engineer (Mar 2025)"
+        highlights:
+          - Engineered a custom, distributed Model Registry service from scratch for a major Search & AI client, closing critical infrastructure gaps where off-the-shelf solutions failed.
+          - Built a Gemini-powered pipeline that parses and unifies unstructured multi-source data into a fault-tolerant, loosely coupled service for reusable downstream retrieval.
+          - Architected an end-to-end delivery prediction system that outperformed external carrier benchmarks, improving logistics accuracy and operational efficiency.
+          - Built global risk assessment pipelines for a top-tier financial client on AWS Lambda, Glue and S3, reducing data validation latency from days to seconds.
+          - Led an engineering initiative delivering 3+ rapid-prototyping engagements, handing off production-ready code to FTE teams.
+      - company: NCR Corporation
+        position: Data Engineer
+        location: Belgrade, Serbia
+        start_date: 2019-08
+        end_date: 2021-06
+        highlights:
+          - Developed Python-based ETL automation on Azure VMs, replacing manual workflows and ensuring 99.9% data availability for downstream consumers.
+          - Modeled database schemas and ported "no-code" pipelines to SQL, reducing technical debt and vendor lock-in.
+      - company: EyeSee
+        position: Data Analyst
+        location: Belgrade, Serbia
+        start_date: 2017-08
+        end_date: 2019-08
+        highlights:
+          - Leveraged SQL and R to transform datasets into actionable business requirements.
+          - Designed and ran experiments and questionnaires; recruited participants via data platforms.
+    education:
+      - institution: Singidunum University
+        area: Information Technology
+        degree: M.Sc.
+        location: Belgrade, Serbia
+      - institution: Faculty of Media and Communications
+        area: Psychology
+        degree: B.Sc.
+        location: Belgrade, Serbia
+    skills:
+      - label: Languages & Data
+        details: Python, SQL, C++, Bash, PySpark
+      - label: ML & GenAI
+        details: PyTorch, MLflow, LangGraph, LlamaIndex, Claude, Gemini
+      - label: Cloud & Infra
+        details: AWS, GCP, Docker, Kubernetes, FastAPI, Git
+    certifications:
+      - bullet: AWS Certified Machine Learning Engineer
+      - bullet: Claude Certified Architect – Foundations
+    languages:
+      - label: English
+        details: Fluent
+      - label: Spanish
+        details: Advanced
+
+design:
+  theme: classic
