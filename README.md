@@ -34,15 +34,6 @@ flowchart LR
 - This public version contains **no personal contact data**. Phone, email and photo are *available upon request* or via LinkedIn.
 - The full version is built in a separate **private** repository that merges private fields in at build time. Personal data never touches this repo or its history.
 
-## Job-specific tailoring
-
-`scripts/tailor.py` tailors the CV to a job description using an LLM (GitHub Models). Guardrails are **enforced in code**:
-
-- The model can only **reorder, select, or rephrase** existing content.
-- Any output introducing a number or technology not already in the CV is **rejected**.
-- Tailoring runs on the public data only, so **no PII is sent to the model**.
-- If the LLM fails, the build falls back to the untailored CV.
-
 ## Edit & build
 
 - **From any browser:** press `.` in this repo to open github.dev, edit `cv.yaml`, and commit. CI does the rest.
