@@ -7,6 +7,8 @@ cv:
     - network: GitHub
       username: LukaPerkovic
   sections:
+    summary:
+      - ML engineer building production GenAI and ML systems, including the parts that make them safe, cheap and trustworthy, and leading them from prototype to production with stakeholders.
     experience:
       - company: EPAM Systems
         position: Senior Machine Learning Engineer
@@ -15,11 +17,12 @@ cv:
         end_date: present
         summary: "Promoted twice: Data Scientist (Jul 2021) → ML Engineer (Dec 2023) → Senior ML Engineer (Mar 2025)"
         highlights:
-          - Engineered a custom, distributed Model Registry service from scratch for a major Search & AI client, closing critical infrastructure gaps where off-the-shelf solutions failed.
-          - Built a Gemini-powered pipeline that parses and unifies unstructured multi-source data into a fault-tolerant, loosely coupled service for reusable downstream retrieval.
-          - Architected an end-to-end delivery prediction system that outperformed external carrier benchmarks, improving logistics accuracy and operational efficiency.
-          - Built global risk assessment pipelines for a top-tier financial client on AWS Lambda, Glue and S3, reducing data validation latency from days to seconds.
-          - Led an engineering initiative delivering 3+ rapid-prototyping engagements, handing off production-ready code to FTE teams.
+          - Co-built, on a two-person team, a production GenAI system for a hyperscaler client that turns emails, chats and tickets from four enterprise sources into structured root-cause signals for supply-chain planning, replacing manual triage. Owned the LLM layer, PII redaction, write path and source connectors.
+          - "Made it safe and cheap by construction: fail-closed PII de-identification before any model call, schema-constrained output with prompt-injection defenses, filter-first processing with prefix caching and rate limiting under a shared LLM quota, and retry-safe idempotent writes."
+          - As sole engineer with two stakeholders, took a delivery-risk ML service from prototype to production; when data quality threatened the project, turned a decision to stop into an approved, scoped MVP.
+          - Built the MLOps rails (model registry with prediction-level lineage, model-to-serving schema contract, gated dev → staging → prod release ladder) and closed an offline-vs-live metric gap worth ~+33 F1 points on long-lead shipments.
+          - Led a four-person team in a competitive proof of concept on predictive maintenance for critical data-center power equipment, one of 3+ rapid-prototyping engagements handed off to FTE teams.
+          - Built global risk-assessment pipelines for a financial client on AWS Lambda, Glue and S3, cutting data-validation latency from days to seconds.
       - company: NCR Corporation
         position: Data Engineer
         location: Belgrade, Serbia
