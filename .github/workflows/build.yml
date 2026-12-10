@@ -34,7 +34,12 @@ jobs:
           pip install "rendercv[full]"
           sudo apt-get install -y poppler-utils
 
-      - run: rendercv render cv.yaml
+      - name: Render (default variant)          # ← changed
+        env:
+          VARIANT: ai-systems
+        run: |
+          bash scripts/select-variant.sh cv.yaml > rendered.yaml
+          rendercv render rendered.yaml
 
       - name: PII check on rendered PDF
         run: |
