@@ -1,3 +1,9 @@
+variants:
+  ai-systems:
+    summary: ML and AI systems engineer focused on reliability and security by design. 7+ years across data engineering, MLOps and production GenAI, taking fail-closed data pipelines, schema-constrained LLM systems and gated release workflows from prototype to production.
+  delivery:
+    summary: Forward-deployed AI and data engineer who turns ambiguous enterprise problems into scoped, secure production systems. 7+ years working directly with business stakeholders across hyperscaler, financial-services and supply-chain clients, from first prototype to production.
+
 cv:
   name: Luka Perkovic
   location: Málaga, Spain · EU Citizen
@@ -7,8 +13,7 @@ cv:
     - network: GitHub
       username: LukaPerkovic
   sections:
-    summary:
-      - ML engineer building production GenAI and ML systems, including the parts that make them safe, cheap and trustworthy, and leading them from prototype to production with stakeholders.
+    summary: []
     experience:
       - company: EPAM Systems
         position: Senior Machine Learning Engineer
@@ -17,12 +22,15 @@ cv:
         end_date: present
         summary: "Promoted twice: Data Scientist (Jul 2021) → ML Engineer (Dec 2023) → Senior ML Engineer (Mar 2025)"
         highlights:
-          - Co-built, on a two-person team, a production GenAI system for a hyperscaler client that turns emails, chats and tickets from four enterprise sources into structured root-cause signals for supply-chain planning, replacing manual triage. Owned the LLM layer, PII redaction, write path and source connectors.
-          - "Made it safe and cheap by construction: fail-closed PII de-identification before any model call, schema-constrained output with prompt-injection defenses, filter-first processing with prefix caching and rate limiting under a shared LLM quota, and retry-safe idempotent writes."
-          - As sole engineer with two stakeholders, took a delivery-risk ML service from prototype to production; when data quality threatened the project, turned a decision to stop into an approved, scoped MVP.
-          - Built the MLOps rails (model registry with prediction-level lineage, model-to-serving schema contract, gated dev → staging → prod release ladder) and closed an offline-vs-live metric gap worth ~+33 F1 points on long-lead shipments.
-          - Led a four-person team in a competitive proof of concept on predictive maintenance for critical data-center power equipment, one of 3+ rapid-prototyping engagements handed off to FTE teams.
-          - Built global risk-assessment pipelines for a financial client on AWS Lambda, Glue and S3, cutting data-validation latency from days to seconds.
+          - text: As sole engineer working directly with two business stakeholders, kept a delivery-risk ML initiative alive when data quality led to a decision to stop; separated what the data could support, renegotiated scope to an approved MVP and took it to production. Later closed an offline-vs-live metric gap (~+33 F1 points on long-lead shipments).
+            only: [delivery]
+          - Co-built, on a two-person team, a production GenAI system for a hyperscaler client that turns unstructured communications from 4 enterprise sources into structured root-cause signals for supply-chain planning, replacing manual triage. Owned the source connectors, LLM layer, PII redaction and write path.
+          - text: "Engineered security and cost controls by construction: fail-closed PII redaction before inference, schema-constrained outputs with prompt-injection defenses, filter-first processing and prefix caching under a shared LLM quota, and retry-safe idempotent writes."
+            only: [ai-systems]
+          - text: As sole engineer, built the MLOps infrastructure for a delivery-risk ML service (model registry with prediction-level lineage, model-to-serving schema contract, gated dev → staging → prod release ladder) and closed an offline-vs-live metric gap (~+33 F1 points on long-lead shipments).
+            only: [ai-systems]
+          - Led a 4-person engineering team in a competitive predictive-maintenance proof of concept for critical data-center power equipment; across 3+ rapid-prototyping engagements, handed off working code to client FTE teams.
+          - Partnered with financial-services stakeholders to replace multi-day batch validation with automated AWS risk-assessment pipelines (Lambda, Glue, S3), cutting turnaround from days to seconds.
       - company: NCR Corporation
         position: Data Engineer
         location: Belgrade, Serbia
