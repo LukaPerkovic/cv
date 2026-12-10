@@ -1,0 +1,15 @@
+[extend]
+useDefault = true
+
+[[rules]]
+id = "phone-number"
+description = "International or local phone number"
+regex = '''\+?\d{1,3}[\s\-/]?\(?\d{2,4}\)?[\s\-/]?\d{3,4}[\s\-/]?\d{3,4}'''
+
+[[rules]]
+id = "personal-email"
+description = "Email on a consumer provider"
+regex = '''[a-zA-Z0-9._%+-]+@(gmail|googlemail|outlook|hotmail|yahoo|icloud|gmx|proton|protonmail)\.[a-z]{2,}'''
+
+[allowlist]
+paths = ['''\.gitleaks\.toml''', '''scripts/''', '''README\.md''']
