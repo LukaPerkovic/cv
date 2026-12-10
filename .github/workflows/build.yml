@@ -9,7 +9,7 @@ jobs:
   pii-check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with: { fetch-depth: 0 }
       - uses: gitleaks/gitleaks-action@v2
         env:
@@ -22,7 +22,7 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with: { python-version: '3.12' }
       - run: pip install "rendercv[full]"
       - run: rendercv render cv.yaml
@@ -37,7 +37,7 @@ jobs:
           PAGES=$(pdfinfo "$PDF" | awk '/^Pages/{print $2}')
           [ "$PAGES" -le 2 ] || { echo "CV is $PAGES pages"; exit 1; }
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: cv-public
           path: rendercv_output/*.pdf
