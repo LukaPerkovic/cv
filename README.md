@@ -40,5 +40,9 @@ flowchart LR
 - **Locally:**
   ```bash
   pip install "rendercv[full]"
-  rendercv render cv.yaml
+  VARIANT=ai-systems bash scripts/select-variant.sh cv.yaml > rendered.yaml
+  rendercv render rendered.yaml
   ```
+
+The CV source supports role-specific variants: shared content is written once, and variant-specific bullets are tagged.
+  
