@@ -1,10 +1,12 @@
 variants:
-  ai-systems:
-    summary: ML and AI systems engineer focused on reliability and security by design. 7+ years across data engineering, MLOps and production GenAI, taking fail-closed data pipelines, schema-constrained LLM systems and gated release workflows from prototype to production.
-  delivery:
-    summary: Forward-deployed AI and data engineer who turns ambiguous enterprise problems into scoped, secure production systems. 7+ years working directly with business stakeholders across hyperscaler, financial-services and supply-chain clients, from first prototype to production.
-
-cv:
+  deployed-ai:
+    summary: >-
+      Applied AI & Deployment Engineer bridging ML systems and 
+      technical stakeholders under strict reliability, security, and latency 
+      constraints. 7+ years across Python/C++ systems, gated ML pipelines, and 
+      rapid customer POCs turning ambiguous operational requirements into 
+      scoped, verifiable production deployments.
+    
   name: Luka Perkovic
   location: Málaga, Spain · EU Citizen
   social_networks:
@@ -22,31 +24,46 @@ cv:
         end_date: present
         summary: "Promoted twice: Data Scientist (Jul 2021) → ML Engineer (Dec 2023) → Senior ML Engineer (Mar 2025)"
         highlights:
-          - text: As sole engineer working directly with two business stakeholders, kept a delivery-risk ML initiative alive when data quality led to a decision to stop; separated what the data could support, renegotiated scope to an approved MVP and took it to production. Later closed an offline-vs-live metric gap (~+33 F1 points on long-lead shipments).
-            only: [delivery]
-          - Co-built, on a two-person team, a production GenAI system for a hyperscaler client that turns unstructured communications from 4 enterprise sources into structured root-cause signals for supply-chain planning, replacing manual triage. Owned the source connectors, LLM layer, PII redaction and write path.
-          - text: "Engineered security and cost controls by construction: fail-closed PII redaction before inference, schema-constrained outputs with prompt-injection defenses, filter-first processing and prefix caching under a shared LLM quota, and retry-safe idempotent writes."
-            only: [ai-systems]
-          - text: As sole engineer, built the MLOps infrastructure for a delivery-risk ML service (model registry with prediction-level lineage, model-to-serving schema contract, gated dev → staging → prod release ladder) and closed an offline-vs-live metric gap (~+33 F1 points on long-lead shipments).
-            only: [ai-systems]
-          - Led a 4-person engineering team in a competitive predictive-maintenance proof of concept for critical data-center power equipment; across 3+ rapid-prototyping engagements, handed off working code to client FTE teams.
-          - Partnered with financial-services stakeholders to replace multi-day batch validation with automated AWS risk-assessment pipelines (Lambda, Glue, S3), cutting turnaround from days to seconds.
+          - >-
+            Led a 4-person engineering team to build and demo a competitive 
+            predictive-maintenance POC for critical data-center power equipment; 
+            drove 3+ rapid-prototyping engagements, 
+            from ambiguous specs to production-ready systems.
+          - >-
+            Co-engineered, (2-person team) a production multi-source AI extraction system for a hyperscaler client; 
+            owned ingestion connectors, model layer, fail-closed PII redaction, 
+            schema-constrained outputs with prompt-injection defenses, prefix caching 
+            under shared inference quotas, and idempotent write paths.
+          - >-
+            As sole engineer, rescued a stalled delivery-risk ML program by auditing data feasibility, 
+            renegotiating scope with business stakeholders to a shippable MVP, and deploying a gated 
+            dev + staging + prod pipeline (model registry, prediction lineage, serving schema contracts) 
+            that closed a ~+33 F1 points offline-vs-live gap.
+          - >- 
+            Replaced multi-day batch risk-validation workflows 
+            with automated AWS risk-assessment pipelines (Lambda, Glue, S3) 
+            for financial services stakeholders, cutting turnaround from days to seconds.
       - company: NCR Corporation
         position: Data Engineer
         location: Belgrade, Serbia
         start_date: 2019-08
         end_date: 2021-06
         highlights:
-          - Developed Python-based ETL automation on Azure VMs, replacing manual workflows and ensuring 99.9% data availability for downstream consumers.
-          - Modeled database schemas and ported "no-code" pipelines to SQL, reducing technical debt and vendor lock-in.
+          - >-
+            Built Python-based ETL automation on Azure VMs, 
+            replacing manual workflows and maintaining 99.9% data availability for downstream consumers.
+          - >- 
+            Redesigned database schemas and migrated no-code pipelines to SQL, 
+            reducing operational debt and vendor lock-in.
       - company: EyeSee
         position: Data Analyst
         location: Belgrade, Serbia
         start_date: 2017-08
         end_date: 2019-08
         highlights:
-          - Leveraged SQL and R to transform datasets into actionable business requirements.
-          - Designed and ran experiments and questionnaires; recruited participants via data platforms.
+          - >-
+            Translated behavioral experiment data into quantitative client 
+            requirements using SQL and R.
     education:
       - institution: Singidunum University
         area: Information Technology
@@ -57,12 +74,12 @@ cv:
         degree: B.Sc.
         location: Belgrade, Serbia
     skills:
-      - label: Languages & Data
-        details: Python, SQL, C++, Bash, PySpark
-      - label: ML & GenAI
-        details: PyTorch, MLflow, LangGraph, LlamaIndex, Claude, Gemini
+      - label: Languages & Systems
+        details: Python, C++, Bash, SQL, Linux, Docker, FastAPI
+      - label: AI/ML & Inference
+        details: PyTorch, MLflow, Claude, Gemini, LLM systems, Evaluation Harnesses
       - label: Cloud & Infra
-        details: AWS, GCP, Docker, Kubernetes, FastAPI, Git
+        details: AWS, GCP, Kubernetes, Git
     certifications:
       - bullet: AWS Certified Machine Learning Engineer
       - bullet: Claude Certified Architect – Foundations
