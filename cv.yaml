@@ -3,10 +3,11 @@ variants:
     summary: >-
       Applied AI & Deployment Engineer bridging ML systems and 
       technical stakeholders under strict reliability, security, and latency 
-      constraints. 7+ years across Python/C++ systems, gated ML pipelines, and 
+      constraints. 7+ years across Python systems, gated ML pipelines, and 
       rapid customer POCs turning ambiguous operational requirements into 
       scoped, verifiable production deployments.
-    
+
+cv:
   name: Luka Perkovic
   location: Málaga, Spain · EU Citizen
   social_networks:
@@ -30,7 +31,7 @@ variants:
             drove 3+ rapid-prototyping engagements, 
             from ambiguous specs to production-ready systems.
           - >-
-            Co-engineered, (2-person team) a production multi-source AI extraction system for a hyperscaler client; 
+            Co-engineered (2-person team) a production multi-source AI extraction system for a hyperscaler client; 
             owned ingestion connectors, model layer, fail-closed PII redaction, 
             schema-constrained outputs with prompt-injection defenses, prefix caching 
             under shared inference quotas, and idempotent write paths.
@@ -77,7 +78,7 @@ variants:
       - label: Languages & Systems
         details: Python, C++, Bash, SQL, Linux, Docker, FastAPI
       - label: AI/ML & Inference
-        details: PyTorch, MLflow, Claude, Gemini, LLM systems, Evaluation Harnesses
+        details: PyTorch, MLflow, Claude, Gemini, LLM systems
       - label: Cloud & Infra
         details: AWS, GCP, Kubernetes, Git
     certifications:
