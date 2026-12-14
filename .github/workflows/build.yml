@@ -36,7 +36,7 @@ jobs:
 
       - name: Render (default variant)          # ← changed
         env:
-          VARIANT: ai-systems
+          VARIANT: deployed-ai
         run: |
           bash scripts/select-variant.sh cv.yaml > rendered.yaml
           rendercv render rendered.yaml
